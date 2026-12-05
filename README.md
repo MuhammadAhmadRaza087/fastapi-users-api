@@ -96,3 +96,14 @@ journalctl -u users-api -f
 | `DATABASE_URL` | `sqlite:///./data/app.db` | Any SQLAlchemy URL |
 | `SEED_ON_STARTUP` | `true` | Add dummy users if the table is empty |
 | `SEED_COUNT` | `25` | How many dummy users |
+
+---
+
+## About the Creator
+
+Built and maintained by **[GhostDevExplains](https://www.youtube.com/@ghostdevexplains)**.
+
+Subscribe for more tutorials on cloud computing, AI development tools, automation, and developer resources.
+
+**YouTube:** https://www.youtube.com/@ghostdevexplains
+**Website:** https://www.ghostdevexplains.com
